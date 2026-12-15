@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毛茸茸角质解放阵线前线_毛茸茸角质解放阵线前线行动日志_毛茸茸角质解放阵线前线志愿者招募</title>
+<meta name="description" content="毛茸茸角质解放阵线前线官方站点，记录毛茸茸角质解放阵线前线的日常行动、成员故事、装备指南与线下活动，欢迎关心毛茸茸角质解放阵线前线的伙伴加入。">
+<meta name="keywords" content="毛茸茸角质解放阵线前线,毛茸茸角质解放阵线前线行动,毛茸茸角质解放阵线前线志愿者">
+<meta name="author" content="毛茸茸角质解放阵线前线">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="毛茸茸角质解放阵线前线_毛茸茸角质解放阵线前线行动日志_毛茸茸角质解放阵线前线志愿者招募">
+<meta property="og:description" content="毛茸茸角质解放阵线前线官方站点，记录日常行动、成员故事与线下活动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1e4d40;
+  --brand-light:#7fb8a6;
+  --accent:#e08a3c;
+  --accent-soft:#f6d9b8;
+  --ink:#1c2a2e;
+  --ink-soft:#4a5a5f;
+  --paper:#f3f7f5;
+  --card:#ffffff;
+  --line:#d9e5e1;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,66,58,.09);
+  --shadow-hover:0 14px 34px rgba(31,66,58,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+h2{font-size:1.7rem;}
+h3{font-size:1.2rem;}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.section{padding:4rem 0;}
+.section-alt{background:#e9f1ee;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  color:var(--brand);background:#dcebe5;padding:.25rem .8rem;border-radius:999px;
+  margin-bottom:.9rem;font-weight:600;
+}
+.lead{color:var(--ink-soft);max-width:58ch;}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark);}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+nav.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#dcebe5;color:var(--brand-dark);outline:none;}
+nav.main-nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-light);}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{position:relative;}
+.search-box input{
+  width:190px;padding:.5rem .8rem .5rem 2rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.88rem;color:var(--ink);
+  transition:border .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(127,184,166,.3);}
+.search-box::before{content:"⌕";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1rem;}
+.menu-toggle{
+  display:none;background:var(--brand-dark);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent-soft);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1e4d40 0%,#2f6f5e 55%,#3d8571 100%);
+  color:#eef6f2;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(224,138,60,.35),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4.5rem 0 5rem;}
+.hero h1{font-size:2.5rem;color:#fff;margin-bottom:1rem;}
+.hero h1 span{color:var(--accent-soft);}
+.hero p{color:#d3e7df;max-width:46ch;}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font-family:inherit;
+  padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#3a2208;}
+.btn-primary:hover{background:#f0a054;color:#2a1805;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,138,60,.35);}
+.btn-ghost{background:transparent;color:#eef6f2;border:1.5px solid rgba(238,246,242,.5);}
+.btn-ghost:hover{background:rgba(238,246,242,.12);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 20px 48px rgba(9,32,26,.45);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.2rem;flex-wrap:wrap;}
+.hero-stats .num{font-size:1.6rem;font-weight:800;color:#fff;display:block;line-height:1.2;}
+.hero-stats .lbl{font-size:.82rem;color:#bcd6cd;letter-spacing:1px;}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light);}
+.card .thumb{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.25rem 1.35rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card h3{margin:0;font-size:1.08rem;}
+.card p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:600;letter-spacing:1px;
+  color:var(--brand-dark);background:#dcebe5;border-radius:999px;padding:.15rem .65rem;
+}
+.tag.accent{background:var(--accent-soft);color:#8a4d12;}
+.card-meta{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;}
+.card-foot{
+  margin-top:auto;padding-top:.9rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-soft);
+}
+.icon-btn{
+  background:#eff6f3;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--ink-soft);font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:#dcebe5;color:var(--brand-dark);}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.icon-btn.active.saved{background:var(--accent);border-color:var(--accent);color:#3a2208;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.5rem 0 2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.4rem 1rem;font-size:.88rem;font-family:inherit;color:var(--ink-soft);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark);}
+.chip:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px;}
+.no-result{display:none;color:var(--ink-soft);padding:1rem 0;font-size:.95rem;}
+
+/* timeline */
+.timeline{position:relative;margin-top:2rem;padding-left:1.6rem;border-left:2px solid var(--line);}
+.timeline-item{position:relative;padding:0 0 2rem 1.4rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-2rem;top:.42rem;width:13px;height:13px;border-radius:50%;
+  background:var(--brand);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+.timeline-item h3{margin:.2rem 0 .4rem;font-size:1.05rem;}
+.timeline-item p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* profile */
+.profile{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.6rem;box-shadow:var(--shadow);display:flex;gap:1.3rem;align-items:flex-start;
+}
+.profile img{width:96px;height:96px;border-radius:20px;object-fit:cover;flex:none;}
+.profile-info h3{margin:0 0 .25rem;}
+.profile-info .role{font-size:.85rem;color:var(--brand);font-weight:600;margin-bottom:.5rem;}
+.profile-info p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .7rem;}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1.05rem 1.25rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q::after{content:"＋";font-size:1.15rem;color:var(--brand);transition:transform .25s;flex:none;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.25rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);padding-bottom:1rem;margin:0;}
+
+/* join form */
+.join-panel{
+  background:linear-gradient(150deg,#224f43,#2f6f5e);color:#eaf4ef;
+  border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.join-panel h2{color:#fff;}
+.join-panel p{color:#c9e0d7;font-size:.95rem;}
+.join-form{display:flex;flex-direction:column;gap:.75rem;}
+.join-form input,.join-form select{
+  padding:.72rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.join-form input::placeholder{color:#b7d3c9;}
+.join-form input:focus,.join-form select:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.16);}
+.join-form select option{color:#1c2a2e;}
+.form-msg{font-size:.86rem;color:var(--accent-soft);min-height:1.2em;}
+
+/* footer */
+footer.site-footer{background:#16352c;color:#b9d2c8;padding:3rem 0 2rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+footer a{color:#b9d2c8;font-size:.9rem;display:block;padding:.2rem 0;}
+footer a:hover{color:var(--accent-soft);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fae a3;
+}
+.footer-bottom span{color:#8faea3;}
+
+/* toast + backtop */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backtop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  border:none;background:var(--brand-dark);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+#backtop.show{opacity:1;pointer-events:auto;}
+#backtop:hover{background:var(--brand);transform:translateY(-3px);}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3.5rem 0;}
+  .hero h1{font-size:2.1rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .join-panel{grid-template-columns:1fr;padding:2rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  .menu-toggle{display:inline-block;}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.1rem;}
+  nav.main-nav a{padding:.65rem .6rem;border-radius:8px;}
+  .search-box input{width:130px;}
+  .section{padding:2.8rem 0;}
+  h2{font-size:1.45rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .profile{flex-direction:column;align-items:center;text-align:center;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.4rem;}
+  .hero h1{font-size:1.85rem;}
+  .timeline{padding-left:1.1rem;}
+}
+@media(max-width:420px){
+  .logo span.logo-text{display:none;}
+  .search-box input{width:110px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="毛茸茸角质解放阵线前线首页">
+      <span class="mark" aria-hidden="true">角</span>
+      <span class="logo-text">毛茸茸角质解放阵线前线</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#mission">阵营主张</a></li>
+        <li><a href="#actions">行动日志</a></li>
+        <li><a href="#members">前线人物</a></li>
+        <li><a href="#gear">装备指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索前线内容" aria-label="搜索前线内容">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">前线 · 常驻更新</span>
+        <h1 id="heroTitle">毛茸茸角质解放阵线前线，在柔软的坚持里记录每一天</h1>
+        <p>毛茸茸角质解放阵线前线是一支以「温柔而坚定」为信条的志愿行动网络。我们把每一次梳理、记录与陪伴都写进前线日志，让关心毛茸茸角质解放阵线前线的伙伴看见真实的过程，也看见持续的改变。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#join">申请加入前线</a>
+          <a class="btn btn-ghost" href="#actions">阅读行动日志</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">128</span><span class="lbl">累计行动日</span></div>
+          <div><span class="num">46</span><span class="lbl">在册前线伙伴</span></div>
+          <div><span class="num">19</span><span class="lbl">合作站点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=900&q=80" alt="毛茸茸角质解放阵线前线伙伴在户外整理毛茸茸角质记录卡片" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="section" id="mission" aria-labelledby="missionTitle">
+    <div class="wrap">
+      <span class="eyebrow">阵营主张</span>
+      <h2 id="missionTitle">毛茸茸角质解放阵线前线在做什么</h2>
+      <p class="lead">我们相信，毛茸茸角质解放阵线前线的价值不在于声势，而在于每一次可被追溯的小行动。下面三条主张，是前线所有伙伴共同认可的行动前提。</p>
+      <div class="grid-3" style="margin-top:2rem;">
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线成员为毛发角质做日常梳理记录" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">主张一</span>
+            <h3>记录先于判断</h3>
+            <p>毛茸茸角质解放阵线前线坚持用统一格式记录毛发与角质状态，让每一次观察都能被复核，避免凭印象下结论。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线伙伴在室内交流护理经验" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">主张二</span>
+            <h3>陪伴先于说教</h3>
+            <p>前线不提供标准答案，只提供耐心。我们更愿意陪一段路，而不是给一句结论，这也是毛茸茸角质解放阵线前线最常被提起的气质。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线志愿者为社区站点整理物资" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">主张三</span>
+            <h3>公开先于声量</h3>
+            <p>行动日志、物资清单与排班表向所有伙伴开放，毛茸茸角质解放阵线前线的透明来自制度，而不是口号。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIONS with filter + search -->
+  <section class="section section-alt" id="actions" aria-labelledby="actionsTitle">
+    <div class="wrap">
+      <span class="eyebrow">行动日志</span>
+      <h2 id="actionsTitle">毛茸茸角质解放阵线前线的近期记录</h2>
+      <p class="lead">以下内容按主题筛选，也可用上方搜索框直接检索。每一条都来自毛茸茸角质解放阵线前线的实际排班与回访。</p>
+
+      <div class="filter-bar" role="group" aria-label="行动日志标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="社区">社区</button>
+        <button class="chip" data-filter="护理">护理</button>
+        <button class="chip" data-filter="记录">记录</button>
+        <button class="chip" data-filter="招募">招募</button>
+      </div>
+
+      <div class="grid-3" id="actionGrid">
+        <article class="card" data-cat="社区" data-text="社区梳理日 老城区 毛茸茸角质解放阵线前线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线在老城区开展社区梳理日" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">社区</span><span class="tag accent">11月 26日</span></div>
+            <h3>老城区第三场梳理日</h3>
+            <p>毛茸茸角质解放阵线前线带着便携工具包走进老城区，为二十余位居民完成基础梳理与角质登记，并留下可回访的卡片。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">32</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="护理" data-text="角质护理 手册 修订 毛茸茸角质解放阵线前线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线护理手册修订会议现场" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">护理</span><span class="tag accent">11月 19日</span></div>
+            <h3>护理手册第四版定稿</h3>
+            <p>经过六轮伙伴互评，毛茸茸角质解放阵线前线的护理手册新增「换季观察」章节，补充了更细分的毛发与角质状态描述。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">48</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="记录" data-text="记录 档案 数字化 毛茸茸角质解放阵线前线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1452857297128-d9c1921a1f7a?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线成员整理记录档案并数字化归档" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">记录</span><span class="tag accent">11月 12日</span></div>
+            <h3>前线档案完成数字化</h3>
+            <p>毛茸茸角质解放阵线前线把半年的纸质记录全部录入共享表格，检索效率明显提升，新伙伴也能快速接手旧个案。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">27</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="招募" data-text="招募 新伙伴 培训 毛茸茸角质解放阵线前线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线新伙伴围坐参加培训" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">招募</span><span class="tag accent">11月 05日</span></div>
+            <h3>第五期伙伴培训结营</h3>
+            <p>本期共有十一位新伙伴通过培训，正式进入毛茸茸角质解放阵线前线的轮值名单，首个任务从记录岗开始。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">56</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="社区" data-text="社区 站点 共建 毛茸茸角质解放阵线前线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线与社区共建服务站点挂牌" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">社区</span><span class="tag accent">10月 28日</span></div>
+            <h3>两处社区站点挂牌</h3>
+            <p>毛茸茸角质解放阵线前线与街道服务中心共建两个常驻点，提供固定时段的梳理与咨询，不再只靠流动服务。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">39</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="护理" data-text="护理 换季 观察 毛茸茸角质解放阵线前线">
+          <img class="thumb" src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=700&q=80" alt="毛茸茸角质解放阵线前线在换季期进行毛发与角质观察" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">护理</span><span class="tag accent">10月 20日</span></div>
+            <h3>换季观察周结果</h3>
+            <p>毛茸茸角质解放阵线前线收集了四十份换季记录，发现干燥环境下的角质状态波动更明显，相关建议已写入手册。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-count">44</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的毛茸茸角质解放阵线前线内容，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- MEMBERS -->
+  <section class="section" id="members" aria-labelledby="membersTitle">
+    <div class="wrap">
+      <span class="eyebrow">前线人物</span>
+      <h2 id="membersTitle">毛茸茸角质解放阵线前线的伙伴们</h2>
+      <p class="lead">前线没有主角，只有愿意轮值的普通人。以下三位伙伴的日常，构成了毛茸茸角质解放阵线前线最稳定的部分。</p>
+      <div class="grid-3" style="margin-top:2rem;">
+        <div class="card">
+          <div class="card-body">
+            <div class="profile" style="padding:0;border:none;box-shadow:none;background:none;">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="毛茸茸角质解放阵线前线记录组伙伴林晚照" width="300" height="300" loading="lazy">
+              <div class="profile-info">
+                <h3>林晚照</h3>
+                <div class="role">记录组 · 轮值三年</div>
+                <p>负责把零散观察整理成可读档案，她常说毛茸茸角质解放阵线前线的记忆就藏在这些编号里。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="profile" style="padding:0;border:none;box-shadow:none;background:none;">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="毛茸茸角质解放阵线前线社区组伙伴周叙" width="300" height="300" loading="lazy">
+              <div class="profile-info">
+                <h3>周叙</h3>
+                <div class="role">社区组 · 站点联络</div>
+                <p>跑遍十九个合作站点，他把毛茸茸角质解放阵线前线的排班表记得比自己的日程还清楚。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="profile" style="padding:0;border:none;box-shadow:none;background:none;">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="毛茸茸角质解放阵线前线护理组伙伴许知微" width="300" height="300" loading="lazy">
+              <div class="profile-info">
+                <h3>许知微</h3>
+                <div class="role">护理组 · 手册编辑</div>
+                <p>第四版护理手册的主要执笔人，她坚持每条建议都要能被普通人当天用上。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEAR -->
+  <section class="section section-alt" id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <span class="eyebrow">装备指南</span>
+      <h2 id="gearTitle">毛茸茸角质解放阵线前线的随身清单</h2>
+      <div class="grid-2" style="margin-top:1.8rem;align-items:start;">
+        <div>
+          <p>前线工具箱不追求复杂，原则是「一个人能背走，两个人能展开」。以下清单由毛茸茸角质解放阵线前线的护理组与记录组共同维护，按使用频率排序。</p>
+          <div class="timeline">
+            <div class="timeline-item">
+              <time>01 · 高频</time>
+              <h3>梳理工具包</h3>
+              <p>分齿距梳具、软毛刷与便携垫布，用于现场基础梳理，所有工具每次行动后统一清洁登记。</p>
+            </div>
+            <div class="timeline-item">
+              <time>02 · 高频</time>
+              <h3>记录卡与标签</h3>
+              <p>统一编号的观察卡，记录毛发状态、角质情况与回访时间，是毛茸茸角质解放阵线前线档案的源头。</p>
+            </div>
+            <div class="timeline-item">
+              <time>03 · 中频</time>
+              <h3>保湿与舒缓小样</h3>
+              <p>仅按需发放，配合说明卡使用，避免过度干预，这也是前线反复强调的分寸感。</p>
+            </div>
+            <div class="timeline-item">
+              <time>04 · 低频</time>
+              <h3>档案备份设备</h3>
+              <p>用于每月一次的数据备份与交叉核对，确保前线的记录不会因为单点故障而中断。</p>
+            </div>
+          </div>
+        </div>
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);">
+          <img src="https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?auto=format&fit=crop&w=800&q=80" alt="毛茸茸角质解放阵线前线整理的梳理工具与记录卡" width="800" height="560" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">关于毛茸茸角质解放阵线前线的提问</h2>
+      <div style="margin-top:1.6rem;max-width:860px;">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">毛茸茸角质解放阵线前线是做什么的？</button>
+          <div class="faq-a"><p>前线是一个以毛发与角质日常记录、基础护理陪伴为核心的志愿行动网络，通过固定站点与流动服务，把可持续的观察方法带给更多家庭。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有任何经验可以加入前线吗？</button>
+          <div class="faq-a"><p>可以。新伙伴从记录岗开始，先跟随轮值完成两次旁听，再进入四小时基础培训。毛茸茸角质解放阵线前线的培训不设门槛，只考察是否愿意按流程执行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">参与前线需要固定投入多少时间？</button>
+          <div class="faq-a"><p>建议每月至少一个半天。前线的排班以两小时为单位，伙伴可按自身情况选择，连续缺席超过三个月会转为待激活状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">行动日志里的记录是否可以公开引用？</button>
+          <div class="faq-a"><p>不含个人信息的汇总数据可以注明来源后引用，涉及具体个案的记录需先联系记录组做匿名化处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果我所在的城市还没有前线站点怎么办？</button>
+          <div class="faq-a"><p>可以先从线上记录岗开始，累计满十次记录后，前线的社区组会协助评估在本地设立流动服务的可能性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="join-panel">
+        <div>
+          <h2 id="joinTitle">加入毛茸茸角质解放阵线前线</h2>
+          <p>填写基本信息后，社区组会在三个工作日内与你联系，安排一次线上说明会。我们更关心你愿意投入的时间，而不是你已有的头衔。</p>
+          <p style="font-size:.86rem;color:#a9c9be;">* 本表单为前端演示，提交后不会发送到外部服务器。</p>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <input type="text" id="joinName" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="text" id="joinCity" placeholder="所在城市" aria-label="所在城市">
+          <select id="joinRole" aria-label="意向岗位">
+            <option value="记录岗">记录岗</option>
+            <option value="社区岗">社区岗</option>
+            <option value="护理岗">护理岗</option>
+            <option value="线上支持">线上支持</option>
+          </select>
+          <button class="btn btn-primary" type="submit">提交申请</button>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>毛茸茸角质解放阵线前线</h3>
+        <p style="font-size:.9rem;max-width:34ch;">以记录与陪伴为核心的前线行动网络，公开排班与日志，欢迎持续的同行者。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#mission">阵营主张</a>
+        <a href="#actions">行动日志</a>
+        <a href="#members">前线人物</a>
+        <a href="#gear">装备指南</a>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <a href="#join">申请加入</a>
+        <a href="#faq">常见问答</a>
+        <a href="#actions">查阅最新日志</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 毛茸茸角质解放阵线前线 · 内容为演示用途</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"毛茸茸角质解放阵线前线",
+  "alternateName":"毛茸茸角质解放阵线前线行动网络",
+  "description":"毛茸茸角质解放阵线前线是一个以毛发与角质日常记录、基础护理陪伴为核心的志愿行动网络。",
+  "foundingDate":"2023-04-10",
+  "areaServed":"中国",
+  "url":"https://example.org/maorongrong-jiaozhi-jiefang-zhenxian-qianxian",
+  "knowsAbout":["毛茸茸角质解放阵线前线","毛发角质记录","社区护理陪伴"],
+  "member":[
+    {"@type":"Person","name":"林晚照","jobTitle":"记录组"},
+    {"@type":"Person","name":"周叙","jobTitle":"社区组"},
+    {"@type":"Person","name":"许知微","jobTitle":"护理组"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#actionGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (document.getElementById('siteSearch').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 搜索 */
+  var search = document.getElementById('siteSearch');
+  search.addEventListener('input', applyFilters);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){ n = Math.max(0, n - 1); btn.classList.remove('active'); }
+      else{ n = n + 1; btn.classList.add('active'); }
+      span.textContent = n;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      showToast(on ? '已取消点赞' : '感谢支持，已点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('active', !on);
+      btn.classList.toggle('saved', !on);
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        it.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        ans.style.maxHeight = ans.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 报名表单 */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    if(!name){
+      formMsg.textContent = '请先填写你的称呼。';
+      return;
+    }
+    formMsg.textContent = '已收到，' + name + '，社区组会在三个工作日内联系你。';
+    showToast('申请已记录');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else{ backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
